@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aishwarya Kumari | Software Developer</title>
+<meta name="claude:search" content="Developer portfolio of Aishwarya Kumari, a computer science undergraduate. An About section with skills and hackathons, and a Projects section featuring a phishing URL detector built with a Chrome extension, FastAPI and a Random Forest model. Responsive, light and dark, no scripts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5fa;--card:#fff;--ink:#141a28;--muted:#4d586f;--line:#d9deea;--accent:#5240d6;--accent-soft:#e9e6ff;--safe:#0b7d68;--safe-soft:#d8f3ec;--bad:#b3410f;--bad-soft:#ffe6d6;--dot:#c5cce0;
+--head:"Bricolage Grotesque",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1322;--card:#161d33;--ink:#eef1fb;--muted:#a8b3cd;--line:#28324f;--accent:#a89cff;--accent-soft:#2a2561;--safe:#4fd9b8;--safe-soft:#10382f;--bad:#ffa66e;--bad-soft:#44230f;--dot:#2a3556}}
+:root[data-theme="dark"]{--bg:#0e1322;--card:#161d33;--ink:#eef1fb;--muted:#a8b3cd;--line:#28324f;--accent:#a89cff;--accent-soft:#2a2561;--safe:#4fd9b8;--safe-soft:#10382f;--bad:#ffa66e;--bad-soft:#44230f;--dot:#2a3556}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;overflow-x:hidden}
+body{margin:0;overflow-x:hidden;overflow-wrap:anywhere;font:clamp(1rem,.95rem + .25vw,1.1rem)/1.65 var(--body);color:var(--ink);background:var(--bg);position:relative}
+body::before{content:"";position:absolute;inset:0 0 auto;height:44rem;z-index:-1;background:radial-gradient(circle,var(--dot) 1.2px,transparent 1.6px) 0 0/26px 26px;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+body::after{content:"";position:absolute;top:-8rem;right:-6rem;width:min(38rem,90vw);height:26rem;z-index:-1;border-radius:50%;background:var(--accent);opacity:.16;filter:blur(90px);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-4rem,3rem) scale(1.15)}}
+h1,h2,h3{font-family:var(--head);line-height:1.05;margin:0 0 .5em;letter-spacing:-.02em}
+p{margin:0 0 1em;max-width:64ch}ul,dl,dd{margin:0;padding:0}li{list-style:none}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:72rem;margin:auto;padding:0 clamp(1rem,4vw,2rem)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 70%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem;padding-block:.75rem}
+.brand{font:800 1.15rem var(--head);color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:.25rem}
+nav a{display:block;padding:.4rem .9rem;border-radius:99px;color:var(--muted);text-decoration:none;font-weight:500;transition:.2s}
+nav a:hover{background:var(--accent-soft);color:var(--accent)}
+section{padding:clamp(3rem,8vw,6.5rem) 0}
+.hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:3rem;align-items:center}
+.eyebrow{font-weight:600;color:var(--accent);margin-bottom:1rem}
+h1{font-size:clamp(2.6rem,1rem + 7.5vw,6rem);font-weight:800}
+.lead{font-size:clamp(1.1rem,1rem + .6vw,1.35rem);color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:99px;border:2px solid var(--accent);font-weight:600;text-decoration:none;text-align:center;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.btn-p{background:var(--accent);color:var(--bg)}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 10px 24px color-mix(in srgb,var(--accent) 40%,transparent)}
+.btn-g{color:var(--accent)}.btn-g:hover{background:var(--accent-soft);transform:translateY(-3px)}
+.links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-weight:500}
+/* signature element: scanner */
+.scan{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.1rem;box-shadow:0 24px 60px -24px color-mix(in srgb,var(--accent) 45%,transparent)}
+.scan-top{display:flex;gap:.4rem;margin-bottom:1rem}.scan-top i{width:.7rem;height:.7rem;border-radius:50%;background:var(--line)}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem .8rem;padding:.8rem .9rem;border:1px solid var(--line);border-radius:12px;font:500 .82rem var(--mono)}
+.row+.row{margin-top:.6rem}
+.chip{font:600 .75rem var(--body);padding:.2rem .7rem;border-radius:99px}
+.ok .chip{background:var(--safe-soft);color:var(--safe)}.no .chip{background:var(--bad-soft);color:var(--bad)}
+.beam{position:absolute;left:0;right:0;height:3rem;top:-3rem;background:linear-gradient(transparent,color-mix(in srgb,var(--accent) 28%,transparent),transparent);border-bottom:2px solid var(--accent);animation:sweep 4.5s linear infinite}
+@keyframes sweep{to{transform:translateY(24rem)}}
+.cap{font-size:.85rem;color:var(--muted);margin:.9rem 0 0}
+/* about */
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2.5rem 3rem;margin-top:1.5rem}
+h2{font-size:clamp(2rem,1.3rem + 3vw,3.4rem);font-weight:800}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem}
+.panel h3{font-size:1.2rem}
+dt{font-weight:600;font-size:.9rem;color:var(--muted);margin:1rem 0 .4rem}dt:first-child{margin-top:0}
+.pills{display:flex;flex-wrap:wrap;gap:.45rem}
+.pills li{padding:.25rem .75rem;font-size:.86rem;font-weight:500;background:var(--accent-soft);color:var(--accent);border:1px solid transparent;border-radius:99px;transition:.2s}
+.pills li:hover{border-color:var(--accent);transform:translateY(-2px)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin-top:1.2rem}
+.mini .panel{padding:1rem 1.1rem;font-size:.95rem}.mini b{display:block;font-family:var(--head);font-size:1.05rem}
+/* project */
+.card{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2rem 3rem;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(1.25rem,4vw,2.5rem);transition:transform .3s,border-color .3s,box-shadow .3s;margin-top:1.5rem}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 24px 50px -20px color-mix(in srgb,var(--accent) 50%,transparent)}
+.card h3{font-size:clamp(1.6rem,1.2rem + 1.6vw,2.4rem)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5rem,1fr));gap:.8rem;margin:1.2rem 0}
+.stat{padding:.8rem;border:1px solid var(--line);border-radius:12px}
+.stat b{display:block;font:800 1.6rem var(--head);color:var(--accent)}.stat span{font-size:.82rem;color:var(--muted)}
+.pts{display:grid;gap:.6rem;color:var(--muted)}.pts li{padding-left:1.2rem;position:relative}
+.pts li::before{content:"";position:absolute;left:0;top:.7em;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent)}
+.bars{padding:1.2rem;border:1px solid var(--line);border-radius:14px;align-self:start}
+.bars p{font-size:.9rem;color:var(--muted)}
+.b{display:grid;grid-template-columns:3.4rem 1fr 3.6rem;gap:.6rem;align-items:center;font-size:.9rem;margin-top:.7rem}
+.t{height:1rem;background:var(--accent-soft);border-radius:99px;overflow:hidden}.t i{display:block;height:100%;border-radius:99px}
+.b1{width:99.8%;background:var(--bad)}.b2{width:24.9%;background:var(--accent)}
+.b b{text-align:right;font-weight:600}
+footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted)}footer p{margin:0 0 .4rem}
+@media (max-width:600px){.btns{flex-direction:column}.btn{width:100%}.b{grid-template-columns:3rem 1fr 3.2rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.beam{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="#top">Aishwarya Kumari</a><nav aria-label="Primary"><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li></ul></nav></div></header>
+<main id="top">
+<section id="about" aria-labelledby="h1">
+<div class="wrap">
+<div class="hero-grid">
+<div>
+<p class="eyebrow">Computer Science and Engineering, Class of 2027</p>
+<h1 id="h1">Aishwarya Kumari</h1>
+<p class="lead">I build full-stack and machine-learning systems end to end, and I’m looking for a Software Development Engineer internship where I can help design scalable, distributed software in an agile team.</p>
+<div class="btns"><a class="btn btn-p" href="mailto:aishwaryakumari117@gmail.com">Get in touch</a><a class="btn btn-g" href="#projects">See my work</a></div>
+<ul class="links"><li><a href="mailto:aishwaryakumari117@gmail.com">aishwaryakumari117@gmail.com</a></li><li><a href="https://github.com/Aishh07" target="_blank" rel="noopener noreferrer">GitHub</a></li><li><a href="https://www.linkedin.com/in/aishwarya-k-07aish" target="_blank" rel="noopener noreferrer">LinkedIn</a></li></ul>
+</div>
+<figure style="margin:0">
+<div class="scan" role="img" aria-label="Illustration of a phishing detector scanning three URLs and labelling them safe or phishing">
+<div class="beam"></div><div class="scan-top"><i></i><i></i><i></i></div>
+<div class="row ok"><span>github.com/login</span><span class="chip">Legitimate</span></div>
+<div class="row no"><span>paypa1-verify.example/login</span><span class="chip">Phishing</span></div>
+<div class="row ok"><span>accounts.google.com</span><span class="chip">Legitimate</span></div>
+</div>
+<figcaption class="cap">What my Phishing URL Detection System does, at a glance.</figcaption>
+</figure>
+</div>
+
+<div class="about">
+<div>
+<h2>About</h2>
+<p>I’m a B.Tech student in Computer Science and Engineering at Amity University (expected 2027, CGPA 7.79), based in Dhanbad, Jharkhand. My foundations are data structures and algorithms, object-oriented design, operating systems and database systems, and I code in C++, Java, Python and JavaScript.</p>
+<p>I like taking a system from idea to deployment: FastAPI services, PostgreSQL and MySQL, Docker, and front ends in HTML, CSS and Next.js, deployed on Vercel and Render. My ML work centres on Random Forests, feature engineering and the Google Gemini API.</p>
+<ul class="mini">
+<li class="panel"><b>Smart India Hackathon 2024</b>Prototyped a solution to a real-world problem statement with a cross-functional team, under time pressure.</li>
+<li class="panel"><b>Women Who Master Hackathon 2026</b>Selected for a national hackathon hosted by Logitech and Aspire For Her (July 2026).</li>
+</ul>
+</div>
+<aside class="panel" aria-labelledby="sk">
+<h3 id="sk">Technical skills</h3>
+<dl>
+<dt>Languages</dt><dd><ul class="pills"><li>C/C++</li><li>Java</li><li>Python</li><li>JavaScript</li></ul></dd>
+<dt>CS fundamentals</dt><dd><ul class="pills"><li>DSA</li><li>OOP</li><li>Operating Systems</li><li>DBMS</li><li>Complexity analysis</li></ul></dd>
+<dt>Backend and systems</dt><dd><ul class="pills"><li>REST APIs</li><li>FastAPI</li><li>PostgreSQL</li><li>MySQL</li><li>Docker</li><li>Distributed design</li></ul></dd>
+<dt>Frontend and tools</dt><dd><ul class="pills"><li>HTML</li><li>CSS</li><li>Next.js</li><li>Git/GitHub</li><li>Vercel</li><li>Render</li><li>Agile/Scrum</li></ul></dd>
+<dt>AI/ML</dt><dd><ul class="pills"><li>Machine learning</li><li>Random Forest</li><li>Feature engineering</li><li>Gemini API</li></ul></dd>
+</dl>
+</aside>
+</div>
+</div>
+</section>
+
+<section id="projects" aria-labelledby="ph">
+<div class="wrap">
+<h2 id="ph">Projects</h2>
+<article class="card">
+<div>
+<h3>Phishing URL Detection System</h3>
+<p>A real-time detector: a Chrome Extension sends each URL to a FastAPI backend that scores it with a Random Forest classifier, deployed live on Render for continuous inference.</p>
+<ul class="stats" aria-label="Key numbers"><li class="stat"><b>150k+</b><span>labeled URLs</span></li><li class="stat"><b>30</b><span>engineered features</span></li><li class="stat"><b>80–85%</b><span>held-out accuracy</span></li><li class="stat"><b>22/22</b><span>curated URLs correct</span></li></ul>
+<ul class="pts"><li>Found and corrected dataset platform bias, improving generalization and cutting false positives on legitimate login pages.</li><li>Validated real-world robustness on manually curated URLs, not just the test split.</li></ul>
+<ul class="pills" style="margin-top:1.2rem" aria-label="Tech stack"><li>Chrome Extension</li><li>FastAPI</li><li>Python</li><li>Random Forest</li><li>Render</li></ul>
+<div class="btns"><a class="btn btn-p" href="#" aria-label="Live demo (add your Render URL)">Live demo</a><a class="btn btn-g" href="https://github.com/Aishh07" target="_blank" rel="noopener noreferrer">GitHub source</a></div>
+</div>
+<div class="bars">
+<h3 style="font-size:1.2rem">One feature was doing all the work</h3>
+<p>Importance of the single most dominant feature, before and after the fix.</p>
+<div class="b"><span>Before</span><span class="t"><i class="b1"></i></span><b>99.8%</b></div>
+<div class="b"><span>After</span><span class="t"><i class="b2"></i></span><b>24.9%</b></div>
+</div>
+</article>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><p>Dhanbad, Jharkhand, India</p><p><a href="mailto:aishwaryakumari117@gmail.com">aishwaryakumari117@gmail.com</a></p></div></footer>
+</body>
+</html>
