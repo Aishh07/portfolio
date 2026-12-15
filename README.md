@@ -2,9 +2,10 @@
 
 # Aishwarya Kumari
 
-### Computer Science Undergraduate &nbsp;|&nbsp; Full-Stack and Machine Learning
+### Computer Science and Engineering Undergraduate &nbsp;|&nbsp; Class of 2027
+**Full-Stack Developer &nbsp;|&nbsp; Aspiring Software Development Engineer**
 
-*I build software that works end to end, from the model to the deployed API.*
+*Dhanbad, Jharkhand, India*
 
 <br>
 
@@ -13,60 +14,90 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aishwarya-k-07aish)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aishwaryakumari117@gmail.com)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![No JavaScript](https://img.shields.io/badge/JavaScript-none-lightgrey?style=flat-square)
-![Responsive](https://img.shields.io/badge/Responsive-375px_to_1200px+-5240d6?style=flat-square)
-![Hosted on](https://img.shields.io/badge/Hosted_on-GitHub_Pages-222?style=flat-square&logo=github)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-## Preview
+## Career objective
 
-> Add your screenshots here after deploying. Save them in a `screenshots/` folder and uncomment the lines below.
-
-<!--
-<p align="center">
-  <img src="screenshots/desktop.png" width="70%" alt="Desktop view">
-  <img src="screenshots/mobile.png" width="22%" alt="Mobile view">
-</p>
--->
+Computer Science and Engineering undergraduate (Class of 2027) with strong foundations in data structures, algorithms, object-oriented design, operating systems and database systems. Proficient in C++, Java and Python, with hands-on experience building and deploying full-stack and machine-learning systems end to end. Seeking a Software Development Engineer internship to design and build scalable, distributed software in a fast-paced, agile environment.
 
 ---
 
-## What's inside
+## Education
 
-| Section | What you'll find |
+| Qualification | Institution | Score | Year |
+| :-- | :-- | :-: | :-: |
+| **B.Tech, Computer Science and Engineering** | Amity University | **CGPA 7.79** | Expected 2027 |
+| Class XII (CBSE) | DAV Public School | 74% | 2023 |
+| Class X (CBSE) | DAV Public School | 84.5% | 2021 |
+
+---
+
+## Technical skills
+
+| Category | Skills |
 | :-- | :-- |
-| **About** | Short introduction, technical skills as tags, hackathons, and contact links |
-| **Projects** | Phishing URL Detection System with key results, a before/after chart, tech tags, and Live Demo and GitHub Source buttons |
-
-### Featured project
-
-**Phishing URL Detection System**: a Chrome Extension sends each URL to a FastAPI backend that scores it with a Random Forest classifier, deployed live on Render.
-
-| 150k+ | 30 | 80-85% | 22/22 |
-| :-: | :-: | :-: | :-: |
-| labeled URLs | engineered features | held-out accuracy | curated URLs correct |
-
-Fixed feature dominance by cutting the top feature's importance from **99.8% to 24.9%**, which improved generalization and reduced false positives on legitimate login pages.
+| **Languages** | C/C++, Java, Python, JavaScript |
+| **CS fundamentals** | Data Structures and Algorithms, Object-Oriented Design (OOPs), Operating Systems, Complexity Analysis (Time and Space), DBMS |
+| **Backend and systems** | REST APIs, FastAPI, PostgreSQL, MySQL, Docker, Distributed Application Design |
+| **Frontend and tools** | HTML, CSS, Next.js, Git/GitHub, Vercel, Render, Agile/Scrum |
+| **AI/ML** | Machine Learning, Random Forest, Feature Engineering, Google Gemini API |
 
 ---
 
-## Design and features
+## Featured project
+
+### Phishing URL Detection System
+`Chrome Extension` `FastAPI` `Python` `Random Forest`
+
+| 150,000+ | 30 | 99.8% to 24.9% | 80-85% | 22 / 22 |
+| :-: | :-: | :-: | :-: | :-: |
+| labeled URLs | engineered features | top-feature importance | held-out accuracy | curated URLs correct |
+
+- Designed and implemented a real-time phishing URL detection system combining a Chrome Extension front end with a FastAPI backend, engineering 30 features across a labeled dataset of 150,000+ URLs to train a Random Forest classifier.
+- Diagnosed and corrected dataset platform bias and feature dominance, reducing over-reliance on a single feature from 99.8% to 24.9% importance, which improved model generalization and cut false positives on legitimate login pages.
+- Achieved 80%-85% held-out test accuracy and validated real-world robustness with 22/22 correct predictions on manually curated URLs; deployed the API live on Render for continuous inference.
+
+[**Live Demo**](#) &nbsp;|&nbsp; [**GitHub Source**](https://github.com/Aishh07)
+
+---
+
+## Achievements and extracurriculars
+
+| Event | Year | Highlights |
+| :-- | :-: | :-- |
+| **Smart India Hackathon** | 2024 | Collaborated in a cross-functional team to design and rapidly prototype a solution for a real-world problem statement, applying agile problem-solving under time constraints. |
+| **Women Who Master Hackathon** | 2026 | Selected to participate in a national hackathon hosted by Logitech and Aspire For Her as part of a 100,000-women empowerment initiative (July 2026). |
+
+---
+
+## Relevant coursework
+
+`Data Structures and Algorithms` `Object-Oriented Programming` `Operating Systems` `Database Management Systems` `Computer Networks` `Software Engineering` `Artificial Intelligence and Machine Learning`
+
+---
+
+## About this portfolio
+
+A responsive two-section site (About and Projects) built with plain HTML5 and CSS3, with no frameworks and no JavaScript.
 
 - **Hero scanner:** a CSS-only animated card showing the detector labelling URLs as legitimate or phishing
-- **Light and dark theme:** follows the visitor's system setting automatically
-- **Sticky glass header:** `backdrop-filter` blur with smooth anchor scrolling
-- **Fluid layout:** `clamp()` typography and auto-fit CSS Grid, no horizontal scroll from 375px to 1200px+
-- **Polished interactions:** hover lift and glow on cards and buttons, tag hover states, visible keyboard focus
-- **Accessible:** semantic HTML, skip-friendly structure, and a reduced-motion fallback
-
----
-
-## Tech stack
+- **Light and dark theme** that follows the visitor's system setting
+- **Sticky glass header** with `backdrop-filter` blur and smooth anchor scrolling
+- **Fluid layout** with `clamp()` typography and auto-fit CSS Grid, no horizontal scroll from 375px to 1200px+
+- **Polished interactions:** hover lift and glow on cards and buttons, visible keyboard focus, reduced-motion fallback
 
 | Area | Tools |
 | :-- | :-- |
@@ -75,57 +106,13 @@ Fixed feature dominance by cutting the top feature's importance from **99.8% to 
 | Fonts | Bricolage Grotesque, Figtree, JetBrains Mono (Google Fonts) |
 | Hosting | GitHub Pages |
 
----
 
-## Project structure
 
 ```text
 portfolio/
 ├── index.html     # page markup and styles
-└── README.md      # you are here
+└── README.md
 ```
-
----
-
-## Run locally
-
-```bash
-git clone https://github.com/Aishh07/portfolio.git
-cd portfolio
-```
-
-Then open `index.html` in any browser. No install or build step is needed.
-
-<details>
-<summary><b>Deploy your own copy on GitHub Pages</b></summary>
-
-<br>
-
-1. Push the project to a public GitHub repository.
-2. Open **Settings**, then **Pages**.
-3. Under **Source**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. After a couple of minutes the site is live at `https://<username>.github.io/<repository>/`.
-
-</details>
-
-<details>
-<summary><b>Customize it</b></summary>
-
-<br>
-
-- Edit text, links and project details directly in `index.html`.
-- Change colors, fonts and spacing through the CSS variables at the top of the `<style>` block (`:root`).
-- To add a resume download, place `resume.pdf` in the folder and add `<a href="resume.pdf" download>Download Resume</a>`.
-
-</details>
-
----
-
-## About me
-
-Computer Science and Engineering student at **Amity University** (Class of 2027), based in Dhanbad, Jharkhand. Strong in data structures and algorithms, OOP, operating systems and databases, and working in C++, Java, Python and JavaScript. Looking for a Software Development Engineer internship.
-
-Hackathons: **Smart India Hackathon 2024** and **Women Who Master Hackathon 2026**.
 
 ---
 
