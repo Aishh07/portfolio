@@ -70,7 +70,7 @@ Computer Science and Engineering undergraduate (Class of 2027) with strong found
 - Diagnosed and corrected dataset platform bias and feature dominance, reducing over-reliance on a single feature from 99.8% to 24.9% importance, which improved model generalization and cut false positives on legitimate login pages.
 - Achieved 80%-85% held-out test accuracy and validated real-world robustness with 22/22 correct predictions on manually curated URLs; deployed the API live on Render for continuous inference.
 
-[**Live Demo**](#) &nbsp;|&nbsp; [**GitHub Source**](https://github.com/Aishh07)
+[**Live Demo**](https://aishh07.github.io/portfolio/) &nbsp;|&nbsp; [**GitHub Source**](https://github.com/Aishh07)
 
 ---
 
