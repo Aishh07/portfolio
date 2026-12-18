@@ -120,7 +120,7 @@ portfolio/
 
 ### Let's connect
 
-[Email](mailto:aishwaryakumari117@gmail.com) &nbsp;|&nbsp; [GitHub](https://github.com/Aishh07) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/aishwarya-k-07aish)  &nbsp;|&nbsp [Portfolio](https://aishh07.github.io/portfolio/)
+[Email](mailto:aishwaryakumari117@gmail.com) &nbsp;|&nbsp; [GitHub](https://github.com/Aishh07) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/aishwarya-k-07aish)  &nbsp;| [Portfolio](https://aishh07.github.io/portfolio/)
 
 <sub>Built with plain HTML and CSS.</sub>
 
